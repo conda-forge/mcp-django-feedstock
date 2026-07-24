@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: mcp-django
-  version: "0.13.0"
+  version: "0.14.0"
   python_check_max: "3.14"
 
 package:
@@ -12,7 +12,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/mcp_django-${{ version }}.tar.gz
-  sha256: 7b1f6d9ce9f7993a81254fe32868bccf1828f70ce8a55ebfaadd2947216da54a
+  sha256: 28f909a44f4d820fbfec2ecef05fd1f970cb2558e060dd4e57e59d66033081e9
 
 build:
   number: 0
